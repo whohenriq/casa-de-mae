@@ -8,12 +8,12 @@ import { furnitureCatalog } from '$lib/utils/furnitureCatalog';
 const project = readProject(JSON.parse(readFileSync(resolve('../plantas/propostas/base-dois-quartos.json'), 'utf8')));
 const floor = project.floors[0];
 
-test('modelo contém os ambientes solicitados e respeita o terreno 8 × 30 m', () => {
+test('modelo contém os ambientes solicitados e respeita o terreno 14 × 30 m', () => {
   expect(floor.rooms.map(room => room.name)).toEqual(expect.arrayContaining([
-    'Quarto 1', 'Quarto 2', 'Banheiro', 'Sala', 'Cozinha', 'Área de serviço', 'Jardim frontal', 'Quintal livre',
+    'Quarto 1', 'Quarto 2', 'Banheiro', 'Sala', 'Cozinha', 'Alpendre / área de serviço', 'Jardim frontal', 'Quintal livre',
   ]));
   const points = floor.walls.flatMap(wall => [wall.start, wall.end]);
-  expect(Math.max(...points.map(point => point.x)) - Math.min(...points.map(point => point.x))).toBe(800);
+  expect(Math.max(...points.map(point => point.x)) - Math.min(...points.map(point => point.x))).toBe(1400);
   expect(Math.max(...points.map(point => point.y)) - Math.min(...points.map(point => point.y))).toBe(3000);
   expect(resolveRoomGeometry(floor)).toHaveLength(9);
 });

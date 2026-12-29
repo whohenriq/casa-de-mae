@@ -23,7 +23,7 @@
 <svelte:head><title>Casa de mãe · 2 quartos e jardim</title></svelte:head>
 <main>
   <section class="intro">
-    <p class="eyebrow">8 × 30 m · 240 m²</p>
+    <p class="eyebrow">14 × 30 m · 420 m²</p>
     <h1>{$t('casa.title')}</h1>
     <h2>{$t('casa.subtitle')}</h2>
     <p class="summary">{$t('casa.summary')}</p>

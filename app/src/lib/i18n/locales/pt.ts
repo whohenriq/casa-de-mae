@@ -1,8 +1,8 @@
 export const pt = {
   "casa.title": "Casa de mãe",
-  "casa.subtitle": "Uma primeira ideia para o terreno de 8 × 30 m",
+  "casa.subtitle": "Uma primeira ideia para o terreno de 14 × 30 m",
   "casa.summary": "Dois quartos, banheiro, sala, cozinha, área de serviço e jardim.",
-  "casa.note": "A casa de 8 × 10 m e sua posição no terreno são provisórias. Vamos ajustar às medidas reais.",
+  "casa.note": "A casa de 6 × 10 m e sua posição no terreno são provisórias. Vamos ajustar às medidas reais.",
   "casa.open": "Abrir modelo em 2D e 3D",
   "casa.library": "Meus projetos salvos",
   "casa.preview": "Planta esquemática do modelo com dois quartos e jardim",

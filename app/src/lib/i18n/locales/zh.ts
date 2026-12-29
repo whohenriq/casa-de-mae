@@ -1,8 +1,8 @@
 export const zh = {
   "casa.title": "Casa de mãe",
-  "casa.subtitle": "A first idea for the 8 × 30 m plot",
+  "casa.subtitle": "A first idea for the 14 × 30 m plot",
   "casa.summary": "Two bedrooms, bathroom, living room, kitchen, laundry and garden.",
-  "casa.note": "The 8 × 10 m house and its position are provisional. We will adjust them to measured dimensions.",
+  "casa.note": "The 6 × 10 m house and its position are provisional. We will adjust them to measured dimensions.",
   "casa.open": "Open model in 2D and 3D",
   "casa.library": "My saved projects",
   "casa.preview": "Schematic plan of the two bedroom house and garden",

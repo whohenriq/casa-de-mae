@@ -1,18 +1,7 @@
-# Modelo base: dois quartos e jardim
+# Modelo atualizado — casa à direita
 
-Terreno informado pela família: **8 m de frente × 30 m de comprimento** (240 m²).
+Confirmado pela família: vista da rua, terreno de 14 × 30 m, casa de 6 m à direita e 8 m livres à esquerda. Entrada na fachada frontal direita, pela sala. Quartos e banheiro à esquerda; parede entre sala e cozinha; alpendre nos fundos; muro com portão de madeira à esquerda da casa.
 
-Esta proposta é um estudo inicial e não descreve a casa existente. A edificação tem 8 × 10 m em eixos, com jardim frontal de 8 × 4 m e quintal livre de 8 × 16 m. A posição e os recuos precisam ser conferidos antes de desenvolver a reforma.
+Premissas provisórias para visualizar: afastamento frontal 4,5 m, casa com 10 m de comprimento e alpendre com 3 m. Ordem da frente aos fundos: quarto 1, banheiro, quarto 2 — ainda a confirmar. Muro e portão representados no lado esquerdo do alpendre; posição, extensão e altura precisam de confirmação. Medidas desenhadas em eixos das paredes, sem definição técnica dos recuos.
 
-- Dois quartos: 3,40 × 4,00 m cada, nos fundos da casa.
-- Banheiro: 3,40 × 2,00 m, acessado pela circulação.
-- Área de serviço: 3,40 × 1,50 m, acessada pela sala.
-- Cozinha: 3,40 × 2,50 m, com passagem para a sala.
-- Sala em L na frente, com espaço para estar e refeições.
-- Circulação central: 1,20 m entre eixos das paredes; saída para os fundos.
-- Jardim frontal e quintal livre, sem cobertura.
-
-As dimensões acima são entre eixos das paredes, não áreas livres internas. Móveis são referências visuais. A planta inicial vazia em `plantas/atual/` continua reservada ao levantamento real.
-
-Arquivo editável: `plantas/propostas/base-dois-quartos.json`.
-Prévia: `exportacoes/base-dois-quartos.svg`.
+Arquivo: `plantas/propostas/base-dois-quartos.json`. A planta de levantamento real permanece separada. Modelos já salvos no navegador não são substituídos; abra uma nova cópia pelo botão da página Casa de mãe.

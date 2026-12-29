@@ -1,7 +1,7 @@
 {
-  "id": "casa-de-mae-base-8x30",
-  "name": "Casa de mãe — base 2 quartos e jardim",
-  "description": "Terreno informado: 8 × 30 m. Estudo inicial: jardim frontal 4 m, casa 10 m e quintal livre 16 m. Dimensões da edificação, implantação e recuos são provisórios; conferir casa existente. Medidas internas desenhadas em eixos de parede.",
+  "id": "casa-de-mae-base-14x30",
+  "name": "Casa de mãe — terreno 14 × 30 m",
+  "description": "Vista da rua: casa de 6 m à direita, faixa livre de 8 m à esquerda. Frente provisória 4,5 m; casa 10 m de comprimento; alpendre 3 m. Quartos e banheiro à esquerda, ordem provisória. Muro com portão de madeira representado na lateral esquerda do alpendre, posição a confirmar.",
   "floors": [
     {
       "id": "terreo-base",
@@ -9,335 +9,13 @@
       "level": 0,
       "walls": [
         {
-          "id": "parede-01",
+          "id": "w0",
           "start": {
             "x": 0,
-            "y": 1400
+            "y": 0
           },
           "end": {
-            "x": 340,
-            "y": 1400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-02",
-          "start": {
-            "x": 340,
-            "y": 1400
-          },
-          "end": {
-            "x": 340,
-            "y": 1000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-03",
-          "start": {
-            "x": 340,
-            "y": 1000
-          },
-          "end": {
-            "x": 0,
-            "y": 1000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-04",
-          "start": {
-            "x": 0,
-            "y": 1000
-          },
-          "end": {
-            "x": 0,
-            "y": 1400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-05",
-          "start": {
-            "x": 460,
-            "y": 1400
-          },
-          "end": {
-            "x": 800,
-            "y": 1400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-06",
-          "start": {
-            "x": 800,
-            "y": 1400
-          },
-          "end": {
-            "x": 800,
-            "y": 1000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-07",
-          "start": {
-            "x": 800,
-            "y": 1000
-          },
-          "end": {
-            "x": 460,
-            "y": 1000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-08",
-          "start": {
-            "x": 460,
-            "y": 1000
-          },
-          "end": {
-            "x": 460,
-            "y": 1400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-09",
-          "start": {
-            "x": 340,
-            "y": 1400
-          },
-          "end": {
-            "x": 460,
-            "y": 1400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-10",
-          "start": {
-            "x": 460,
-            "y": 1000
-          },
-          "end": {
-            "x": 460,
-            "y": 750
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-11",
-          "start": {
-            "x": 460,
-            "y": 750
-          },
-          "end": {
-            "x": 340,
-            "y": 750
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-12",
-          "start": {
-            "x": 340,
-            "y": 750
-          },
-          "end": {
-            "x": 340,
-            "y": 800
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-13",
-          "start": {
-            "x": 340,
-            "y": 800
-          },
-          "end": {
-            "x": 340,
-            "y": 1000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-14",
-          "start": {
-            "x": 340,
-            "y": 800
-          },
-          "end": {
-            "x": 0,
-            "y": 800
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-15",
-          "start": {
-            "x": 0,
-            "y": 800
-          },
-          "end": {
-            "x": 0,
-            "y": 1000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-16",
-          "start": {
-            "x": 340,
-            "y": 750
-          },
-          "end": {
-            "x": 340,
-            "y": 650
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-17",
-          "start": {
-            "x": 340,
-            "y": 650
-          },
-          "end": {
-            "x": 0,
-            "y": 650
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-18",
-          "start": {
-            "x": 0,
-            "y": 650
-          },
-          "end": {
-            "x": 0,
-            "y": 800
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-19",
-          "start": {
-            "x": 800,
-            "y": 1000
-          },
-          "end": {
-            "x": 800,
-            "y": 750
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-20",
-          "start": {
-            "x": 800,
-            "y": 750
-          },
-          "end": {
-            "x": 460,
-            "y": 750
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-21",
-          "start": {
-            "x": 800,
-            "y": 750
-          },
-          "end": {
-            "x": 800,
-            "y": 400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-22",
-          "start": {
-            "x": 800,
-            "y": 400
-          },
-          "end": {
-            "x": 0,
-            "y": 400
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-23",
-          "start": {
-            "x": 0,
-            "y": 400
-          },
-          "end": {
-            "x": 0,
-            "y": 650
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "parede-24",
-          "start": {
-            "x": 800,
-            "y": 400
-          },
-          "end": {
-            "x": 800,
+            "x": 1400,
             "y": 0
           },
           "thickness": 1,
@@ -345,10 +23,66 @@
           "color": "#eee9e1"
         },
         {
-          "id": "parede-25",
+          "id": "w1",
+          "start": {
+            "x": 1400,
+            "y": 0
+          },
+          "end": {
+            "x": 1400,
+            "y": 450
+          },
+          "thickness": 1,
+          "height": 0,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w2",
+          "start": {
+            "x": 1400,
+            "y": 450
+          },
+          "end": {
+            "x": 1100,
+            "y": 450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w3",
+          "start": {
+            "x": 1100,
+            "y": 450
+          },
+          "end": {
+            "x": 800,
+            "y": 450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w4",
           "start": {
             "x": 800,
-            "y": 0
+            "y": 450
+          },
+          "end": {
+            "x": 0,
+            "y": 450
+          },
+          "thickness": 1,
+          "height": 0,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w5",
+          "start": {
+            "x": 0,
+            "y": 450
           },
           "end": {
             "x": 0,
@@ -359,27 +93,111 @@
           "color": "#eee9e1"
         },
         {
-          "id": "parede-26",
+          "id": "w6",
           "start": {
-            "x": 0,
-            "y": 0
+            "x": 800,
+            "y": 450
+          },
+          "end": {
+            "x": 800,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w7",
+          "start": {
+            "x": 800,
+            "y": 800
+          },
+          "end": {
+            "x": 800,
+            "y": 1000
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w8",
+          "start": {
+            "x": 800,
+            "y": 1000
+          },
+          "end": {
+            "x": 800,
+            "y": 1450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w9",
+          "start": {
+            "x": 800,
+            "y": 1450
+          },
+          "end": {
+            "x": 800,
+            "y": 1750
+          },
+          "thickness": 15,
+          "height": 200,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w10",
+          "start": {
+            "x": 800,
+            "y": 1750
           },
           "end": {
             "x": 0,
-            "y": 400
+            "y": 1750
           },
           "thickness": 1,
           "height": 0,
           "color": "#eee9e1"
         },
         {
-          "id": "parede-27",
+          "id": "w11",
           "start": {
             "x": 0,
-            "y": 3000
+            "y": 1750
           },
           "end": {
+            "x": 0,
+            "y": 450
+          },
+          "thickness": 1,
+          "height": 0,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w12",
+          "start": {
             "x": 800,
+            "y": 1750
+          },
+          "end": {
+            "x": 1400,
+            "y": 1750
+          },
+          "thickness": 1,
+          "height": 0,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w13",
+          "start": {
+            "x": 1400,
+            "y": 1750
+          },
+          "end": {
+            "x": 1400,
             "y": 3000
           },
           "thickness": 1,
@@ -387,28 +205,196 @@
           "color": "#eee9e1"
         },
         {
-          "id": "parede-28",
+          "id": "w14",
           "start": {
-            "x": 800,
+            "x": 1400,
             "y": 3000
           },
           "end": {
-            "x": 800,
-            "y": 1400
+            "x": 0,
+            "y": 3000
           },
           "thickness": 1,
           "height": 0,
           "color": "#eee9e1"
         },
         {
-          "id": "parede-29",
+          "id": "w15",
           "start": {
             "x": 0,
-            "y": 1400
+            "y": 3000
           },
           "end": {
             "x": 0,
-            "y": 3000
+            "y": 1750
+          },
+          "thickness": 1,
+          "height": 0,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w16",
+          "start": {
+            "x": 1100,
+            "y": 450
+          },
+          "end": {
+            "x": 1100,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w17",
+          "start": {
+            "x": 1100,
+            "y": 800
+          },
+          "end": {
+            "x": 800,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w18",
+          "start": {
+            "x": 1100,
+            "y": 800
+          },
+          "end": {
+            "x": 1100,
+            "y": 950
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w19",
+          "start": {
+            "x": 1100,
+            "y": 950
+          },
+          "end": {
+            "x": 1100,
+            "y": 1000
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w20",
+          "start": {
+            "x": 1100,
+            "y": 1000
+          },
+          "end": {
+            "x": 800,
+            "y": 1000
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w21",
+          "start": {
+            "x": 1100,
+            "y": 1000
+          },
+          "end": {
+            "x": 1100,
+            "y": 1450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w22",
+          "start": {
+            "x": 1100,
+            "y": 1450
+          },
+          "end": {
+            "x": 800,
+            "y": 1450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w23",
+          "start": {
+            "x": 1400,
+            "y": 450
+          },
+          "end": {
+            "x": 1400,
+            "y": 950
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w24",
+          "start": {
+            "x": 1400,
+            "y": 950
+          },
+          "end": {
+            "x": 1100,
+            "y": 950
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w25",
+          "start": {
+            "x": 1400,
+            "y": 950
+          },
+          "end": {
+            "x": 1400,
+            "y": 1450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w26",
+          "start": {
+            "x": 1400,
+            "y": 1450
+          },
+          "end": {
+            "x": 1100,
+            "y": 1450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w27",
+          "start": {
+            "x": 1400,
+            "y": 1450
+          },
+          "end": {
+            "x": 1400,
+            "y": 1750
           },
           "thickness": 1,
           "height": 0,
@@ -417,286 +403,273 @@
       ],
       "rooms": [
         {
-          "id": "quarto-1",
-          "name": "Quarto 1",
-          "walls": [
-            "parede-01",
-            "parede-02",
-            "parede-03",
-            "parede-04"
-          ],
-          "floorTexture": "light-oak",
-          "area": 13.6,
-          "color": "#e5ddf5",
-          "roomType": "indoor"
-        },
-        {
-          "id": "quarto-2",
-          "name": "Quarto 2",
-          "walls": [
-            "parede-05",
-            "parede-06",
-            "parede-07",
-            "parede-08"
-          ],
-          "floorTexture": "light-oak",
-          "area": 13.6,
-          "color": "#dedff5",
-          "roomType": "indoor"
-        },
-        {
-          "id": "circulacao",
-          "name": "Circulação",
-          "walls": [
-            "parede-09",
-            "parede-08",
-            "parede-10",
-            "parede-11",
-            "parede-12",
-            "parede-13",
-            "parede-02"
-          ],
-          "floorTexture": "light-oak",
-          "area": 7.8,
-          "color": "#f3eee3",
-          "roomType": "indoor"
-        },
-        {
-          "id": "banheiro",
-          "name": "Banheiro",
-          "walls": [
-            "parede-03",
-            "parede-13",
-            "parede-14",
-            "parede-15"
-          ],
-          "floorTexture": "ceramic-white",
-          "area": 6.8,
-          "color": "#d8edf0",
-          "roomType": "indoor"
-        },
-        {
-          "id": "servico",
-          "name": "Área de serviço",
-          "walls": [
-            "parede-14",
-            "parede-12",
-            "parede-16",
-            "parede-17",
-            "parede-18"
-          ],
-          "floorTexture": "ceramic-white",
-          "area": 5.1,
-          "color": "#e7e8df",
-          "roomType": "utility"
-        },
-        {
-          "id": "cozinha",
-          "name": "Cozinha",
-          "walls": [
-            "parede-07",
-            "parede-19",
-            "parede-20",
-            "parede-10"
-          ],
-          "floorTexture": "ceramic-white",
-          "area": 8.5,
-          "color": "#fae7ce",
-          "roomType": "indoor"
-        },
-        {
-          "id": "sala",
-          "name": "Sala",
-          "walls": [
-            "parede-11",
-            "parede-20",
-            "parede-21",
-            "parede-22",
-            "parede-23",
-            "parede-17",
-            "parede-16"
-          ],
-          "floorTexture": "light-oak",
-          "area": 24.6,
-          "color": "#f3e7db",
-          "roomType": "indoor"
-        },
-        {
-          "id": "jardim",
+          "id": "r0",
           "name": "Jardim frontal",
           "walls": [
-            "parede-22",
-            "parede-24",
-            "parede-25",
-            "parede-26"
+            "w0",
+            "w1",
+            "w2",
+            "w3",
+            "w4",
+            "w5"
           ],
           "floorTexture": "none",
-          "area": 32.0,
-          "color": "#cce4ca",
+          "area": 63.0,
+          "color": "#bfd4b0",
           "roomType": "outdoor"
         },
         {
-          "id": "quintal",
-          "name": "Quintal livre",
+          "id": "r1",
+          "name": "Área livre à esquerda",
           "walls": [
-            "parede-27",
-            "parede-28",
-            "parede-05",
-            "parede-09",
-            "parede-01",
-            "parede-29"
+            "w4",
+            "w6",
+            "w7",
+            "w8",
+            "w9",
+            "w10",
+            "w11"
           ],
           "floorTexture": "none",
-          "area": 128.0,
-          "color": "#dcebd5",
+          "area": 104.0,
+          "color": "#bfd4b0",
           "roomType": "outdoor"
+        },
+        {
+          "id": "r2",
+          "name": "Quintal livre",
+          "walls": [
+            "w10",
+            "w12",
+            "w13",
+            "w14",
+            "w15"
+          ],
+          "floorTexture": "none",
+          "area": 175.0,
+          "color": "#bfd4b0",
+          "roomType": "outdoor"
+        },
+        {
+          "id": "r3",
+          "name": "Quarto 1",
+          "walls": [
+            "w3",
+            "w16",
+            "w17",
+            "w6"
+          ],
+          "floorTexture": "ceramic-white",
+          "area": 10.5,
+          "color": "#efe6d5",
+          "roomType": "indoor"
+        },
+        {
+          "id": "r4",
+          "name": "Banheiro",
+          "walls": [
+            "w17",
+            "w18",
+            "w19",
+            "w20",
+            "w7"
+          ],
+          "floorTexture": "ceramic-white",
+          "area": 6.0,
+          "color": "#efe6d5",
+          "roomType": "indoor"
+        },
+        {
+          "id": "r5",
+          "name": "Quarto 2",
+          "walls": [
+            "w20",
+            "w21",
+            "w22",
+            "w8"
+          ],
+          "floorTexture": "ceramic-white",
+          "area": 13.5,
+          "color": "#efe6d5",
+          "roomType": "indoor"
+        },
+        {
+          "id": "r6",
+          "name": "Sala",
+          "walls": [
+            "w2",
+            "w23",
+            "w24",
+            "w18",
+            "w16"
+          ],
+          "floorTexture": "ceramic-white",
+          "area": 15.0,
+          "color": "#efe6d5",
+          "roomType": "indoor"
+        },
+        {
+          "id": "r7",
+          "name": "Cozinha",
+          "walls": [
+            "w24",
+            "w25",
+            "w26",
+            "w21",
+            "w19"
+          ],
+          "floorTexture": "ceramic-white",
+          "area": 15.0,
+          "color": "#efe6d5",
+          "roomType": "indoor"
+        },
+        {
+          "id": "r8",
+          "name": "Alpendre / área de serviço",
+          "walls": [
+            "w22",
+            "w26",
+            "w27",
+            "w12",
+            "w9"
+          ],
+          "floorTexture": "ceramic-white",
+          "area": 18.0,
+          "color": "#efe6d5",
+          "roomType": "utility"
         }
       ],
       "doors": [
         {
-          "id": "porta-entrada",
-          "wallId": "parede-22",
-          "position": 0.2625,
-          "width": 100,
+          "id": "entrada",
+          "wallId": "w2",
+          "position": 0.36666666666666664,
+          "width": 90,
           "height": 210,
           "type": "single",
           "swingDirection": "left",
-          "flipSide": false
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
         },
         {
-          "id": "porta-quarto-1",
-          "wallId": "parede-02",
-          "position": 0.725,
+          "id": "quarto1",
+          "wallId": "w16",
+          "position": 0.7142857142857143,
           "width": 80,
           "height": 210,
           "type": "single",
           "swingDirection": "left",
-          "flipSide": false
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
         },
         {
-          "id": "porta-quarto-2",
-          "wallId": "parede-08",
-          "position": 0.275,
+          "id": "banheiro",
+          "wallId": "w18",
+          "position": 0.4666666666666667,
           "width": 80,
           "height": 210,
           "type": "single",
           "swingDirection": "left",
-          "flipSide": false
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
         },
         {
-          "id": "porta-banheiro",
-          "wallId": "parede-13",
+          "id": "quarto2",
+          "wallId": "w21",
+          "position": 0.7111111111111111,
+          "width": 80,
+          "height": 210,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
+        },
+        {
+          "id": "sala-cozinha",
+          "wallId": "w24",
+          "position": 0.4666666666666667,
+          "width": 90,
+          "height": 210,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
+        },
+        {
+          "id": "cozinha-alpendre",
+          "wallId": "w26",
+          "position": 0.4,
+          "width": 90,
+          "height": 210,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
+        },
+        {
+          "id": "portao-madeira",
+          "wallId": "w9",
           "position": 0.5,
-          "width": 80,
+          "width": 110,
           "height": 210,
           "type": "single",
           "swingDirection": "left",
-          "flipSide": false
-        },
-        {
-          "id": "porta-lavanderia",
-          "wallId": "parede-17",
-          "position": 0.22058823529411764,
-          "width": 80,
-          "height": 210,
-          "type": "sliding",
-          "swingDirection": "left",
-          "flipSide": false
-        },
-        {
-          "id": "porta-cozinha",
-          "wallId": "parede-20",
-          "position": 0.5294117647058824,
-          "width": 140,
-          "height": 210,
-          "type": "opening",
-          "swingDirection": "left",
-          "flipSide": false
-        },
-        {
-          "id": "porta-corredor",
-          "wallId": "parede-11",
-          "position": 0.5,
-          "width": 95,
-          "height": 210,
-          "type": "opening",
-          "swingDirection": "left",
-          "flipSide": false
-        },
-        {
-          "id": "porta-fundos",
-          "wallId": "parede-09",
-          "position": 0.5,
-          "width": 85,
-          "height": 210,
-          "type": "single",
-          "swingDirection": "left",
-          "flipSide": false
+          "flipSide": false,
+          "frameColor": "#875a32",
+          "leafStyle": "slab"
         }
       ],
       "windows": [
         {
-          "id": "janela-quarto-1",
-          "wallId": "parede-01",
-          "position": 0.45588235294117646,
-          "width": 140,
-          "height": 120,
-          "sillHeight": 90,
-          "type": "sliding"
-        },
-        {
-          "id": "janela-quarto-2",
-          "wallId": "parede-05",
-          "position": 0.5294117647058824,
-          "width": 140,
-          "height": 120,
-          "sillHeight": 90,
-          "type": "sliding"
+          "id": "janela-q1",
+          "wallId": "w6",
+          "position": 0.4857142857142857,
+          "width": 120,
+          "height": 110,
+          "type": "sliding",
+          "sillHeight": 100
         },
         {
           "id": "janela-banheiro",
-          "wallId": "parede-15",
+          "wallId": "w7",
           "position": 0.5,
-          "width": 70,
-          "height": 60,
-          "sillHeight": 150,
-          "type": "sliding"
+          "width": 60,
+          "height": 110,
+          "type": "sliding",
+          "sillHeight": 100
         },
         {
-          "id": "janela-servico",
-          "wallId": "parede-18",
-          "position": 0.4666666666666667,
-          "width": 70,
-          "height": 90,
-          "sillHeight": 120,
-          "type": "sliding"
-        },
-        {
-          "id": "janela-cozinha",
-          "wallId": "parede-19",
-          "position": 0.48,
+          "id": "janela-q2",
+          "wallId": "w8",
+          "position": 0.4222222222222222,
           "width": 120,
-          "height": 100,
-          "sillHeight": 110,
-          "type": "sliding"
+          "height": 110,
+          "type": "sliding",
+          "sillHeight": 100
         },
         {
           "id": "janela-sala",
-          "wallId": "parede-22",
-          "position": 0.7625,
-          "width": 180,
-          "height": 120,
-          "sillHeight": 90,
-          "type": "sliding"
+          "wallId": "w2",
+          "position": 0.8166666666666667,
+          "width": 70,
+          "height": 110,
+          "type": "sliding",
+          "sillHeight": 100
         }
       ],
       "furniture": [
         {
-          "id": "cama-casal",
+          "id": "cama1",
           "catalogId": "bed_queen",
           "position": {
-            "x": 145,
-            "y": 1255
+            "x": 945,
+            "y": 570
           },
           "rotation": 0,
           "scale": {
@@ -706,27 +679,11 @@
           }
         },
         {
-          "id": "roupeiro-1",
-          "catalogId": "wardrobe",
-          "position": {
-            "x": 135,
-            "y": 1050
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          },
-          "width": 200,
-          "depth": 55
-        },
-        {
-          "id": "cama-solteiro",
+          "id": "cama2",
           "catalogId": "bed_twin",
           "position": {
-            "x": 640,
-            "y": 1260
+            "x": 945,
+            "y": 1120
           },
           "rotation": 0,
           "scale": {
@@ -736,42 +693,80 @@
           }
         },
         {
-          "id": "roupeiro-2",
-          "catalogId": "wardrobe",
+          "id": "sofa",
+          "catalogId": "sofa",
           "position": {
-            "x": 675,
-            "y": 1050
+            "x": 1250,
+            "y": 780
           },
           "rotation": 0,
           "scale": {
             "x": 1,
             "y": 1,
             "z": 1
-          },
-          "width": 180,
-          "depth": 55
+          }
         },
         {
-          "id": "box",
-          "catalogId": "shower",
+          "id": "pia",
+          "catalogId": "sink_k",
           "position": {
-            "x": 65,
-            "y": 940
+            "x": 1160,
+            "y": 1060
           },
           "rotation": 0,
           "scale": {
             "x": 1,
             "y": 1,
             "z": 1
+          }
+        },
+        {
+          "id": "fogao",
+          "catalogId": "stove",
+          "position": {
+            "x": 1340,
+            "y": 1070
           },
-          "width": 90,
-          "depth": 90
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "geladeira",
+          "catalogId": "fridge",
+          "position": {
+            "x": 1340,
+            "y": 1200
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
         },
         {
           "id": "vaso",
           "catalogId": "toilet",
           "position": {
-            "x": 165,
+            "x": 850,
+            "y": 850
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "box",
+          "catalogId": "shower",
+          "position": {
+            "x": 855,
             "y": 945
           },
           "rotation": 0,
@@ -785,8 +780,8 @@
           "id": "lavatorio",
           "catalogId": "sink_b",
           "position": {
-            "x": 250,
-            "y": 965
+            "x": 1000,
+            "y": 840
           },
           "rotation": 0,
           "scale": {
@@ -799,8 +794,8 @@
           "id": "lavadora",
           "catalogId": "washer_dryer",
           "position": {
-            "x": 65,
-            "y": 720
+            "x": 1350,
+            "y": 1690
           },
           "rotation": 0,
           "scale": {
@@ -813,8 +808,8 @@
           "id": "tanque",
           "catalogId": "sink_k",
           "position": {
-            "x": 150,
-            "y": 720
+            "x": 1250,
+            "y": 1690
           },
           "rotation": 0,
           "scale": {
@@ -824,111 +819,11 @@
           }
         },
         {
-          "id": "geladeira",
-          "catalogId": "fridge",
-          "position": {
-            "x": 735,
-            "y": 940
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          }
-        },
-        {
-          "id": "fogao",
-          "catalogId": "stove",
-          "position": {
-            "x": 735,
-            "y": 840
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          }
-        },
-        {
-          "id": "pia-cozinha",
-          "catalogId": "sink_k",
-          "position": {
-            "x": 525,
-            "y": 940
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          },
-          "width": 100,
-          "depth": 60
-        },
-        {
-          "id": "sofa",
-          "catalogId": "sofa",
-          "position": {
-            "x": 145,
-            "y": 545
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          }
-        },
-        {
-          "id": "mesa",
-          "catalogId": "dining_table",
-          "position": {
-            "x": 700,
-            "y": 580
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          }
-        },
-        {
-          "id": "cadeira-1",
-          "catalogId": "dining_chair",
-          "position": {
-            "x": 700,
-            "y": 660
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          }
-        },
-        {
-          "id": "cadeira-2",
-          "catalogId": "dining_chair",
-          "position": {
-            "x": 700,
-            "y": 500
-          },
-          "rotation": 180,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          }
-        },
-        {
-          "id": "arvore-jardim",
+          "id": "arvore",
           "catalogId": "tree_small",
           "position": {
-            "x": 170,
-            "y": 200
+            "x": 300,
+            "y": 220
           },
           "rotation": 0,
           "scale": {
@@ -936,38 +831,6 @@
             "y": 1,
             "z": 1
           }
-        },
-        {
-          "id": "canteiro",
-          "catalogId": "flower_bed",
-          "position": {
-            "x": 685,
-            "y": 120
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          },
-          "width": 150,
-          "depth": 50
-        },
-        {
-          "id": "banco",
-          "catalogId": "bench_outdoor",
-          "position": {
-            "x": 175,
-            "y": 320
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1,
-            "z": 1
-          },
-          "width": 140,
-          "depth": 50
         }
       ],
       "stairs": [],
@@ -981,21 +844,21 @@
   ],
   "activeFloorId": "terreo-base",
   "createdAt": "2026-12-29T00:00:00Z",
-  "updatedAt": "2026-12-29T00:00:00Z",
+  "updatedAt": "2026-12-29T13:10:00Z",
   "site": {
     "id": "terreno",
-    "name": "Terreno 8 × 30 m",
+    "name": "Terreno 14 × 30 m",
     "boundary": [
       {
         "x": 0,
         "y": 0
       },
       {
-        "x": 800,
+        "x": 1400,
         "y": 0
       },
       {
-        "x": 800,
+        "x": 1400,
         "y": 3000
       },
       {
