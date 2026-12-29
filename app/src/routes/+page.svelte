@@ -174,6 +174,7 @@
 {#if packageOpen}<ProjectPackageDialog onclose={() => packageOpen = false} onimported={afterRestore} />{/if}
 
 <div class="min-h-screen bg-gray-50">
+  <a href={resolve('/casa')} class="block bg-emerald-900 px-6 py-4 text-center font-semibold text-white">{$t('casa.title')} · {$t('casa.open')} →</a>
   <!-- Header -->
   <div class="bg-gradient-to-r from-slate-800 to-slate-700 shadow-sm">
     <div class="max-w-5xl mx-auto px-6 py-5 flex flex-wrap gap-4 items-center justify-between">

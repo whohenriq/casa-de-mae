@@ -6,3 +6,5 @@ mkdirSync(build + 'editor', { recursive: true });
 copyFileSync(build + '404.html', build + 'editor/index.html');
 writeFileSync(build + '.nojekyll', '');
 console.log('Pages: entrada inicial, editor e fallback gerados.');
+mkdirSync(build + 'casa', { recursive: true });
+copyFileSync(build + '404.html', build + 'casa/index.html');

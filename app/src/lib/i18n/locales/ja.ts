@@ -1,4 +1,15 @@
 export const ja = {
+  "casa.title": "Casa de mãe",
+  "casa.subtitle": "A first idea for the 8 × 30 m plot",
+  "casa.summary": "Two bedrooms, bathroom, living room, kitchen, laundry and garden.",
+  "casa.note": "The 8 × 10 m house and its position are provisional. We will adjust them to measured dimensions.",
+  "casa.open": "Open model in 2D and 3D",
+  "casa.library": "My saved projects",
+  "casa.preview": "Schematic plan of the two bedroom house and garden",
+  "casa.busy": "Preparing model…",
+  "casa.error": "Could not open. Retry or import the JSON file.",
+  "casa.save": "Edits stay in this browser. Export JSON to record a version on GitHub.",
+
   "settings.title": "設定",
   "settings.close": "設定を閉じる",
   "settings.tabProject": "プロジェクト",

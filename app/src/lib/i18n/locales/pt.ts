@@ -1,4 +1,15 @@
 export const pt = {
+  "casa.title": "Casa de mãe",
+  "casa.subtitle": "Uma primeira ideia para o terreno de 8 × 30 m",
+  "casa.summary": "Dois quartos, banheiro, sala, cozinha, área de serviço e jardim.",
+  "casa.note": "A casa de 8 × 10 m e sua posição no terreno são provisórias. Vamos ajustar às medidas reais.",
+  "casa.open": "Abrir modelo em 2D e 3D",
+  "casa.library": "Meus projetos salvos",
+  "casa.preview": "Planta esquemática do modelo com dois quartos e jardim",
+  "casa.busy": "Preparando modelo…",
+  "casa.error": "Não foi possível abrir. Tente novamente ou importe o arquivo JSON.",
+  "casa.save": "Suas edições ficam neste navegador. Exporte o JSON para registrar uma versão no GitHub.",
+
   "settings.title": "Configurações",
   "settings.close": "Fechar configurações",
   "settings.tabProject": "Projeto",

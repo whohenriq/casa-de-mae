@@ -2,7 +2,13 @@
 
 Projeto da reforma, baseado no [OpenPlan3D](https://github.com/laanlabs/openPlan3D).
 
-**Editor:** https://whohenriq.github.io/casa-de-mae/
+**Modelo inicial:** https://whohenriq.github.io/casa-de-mae/casa/
+
+**Editor e biblioteca:** https://whohenriq.github.io/casa-de-mae/
+
+Terreno informado: **8 × 30 m**. O modelo inicial inclui dois quartos, banheiro, sala, cozinha, área de serviço, jardim frontal e quintal. A edificação e a implantação são provisórias; veja [as premissas](docs/MODELO-BASE.md).
+
+![Modelo base](exportacoes/base-dois-quartos.svg)
 
 ## Começar
 
