@@ -9,12 +9,12 @@ const floor = project.floors[0];
 
 test('modelo contém os ambientes solicitados e respeita o terreno 14 × 30 m', () => {
   expect(floor.rooms.map(room => room.name)).toEqual(expect.arrayContaining([
-    'Quarto 1', 'Quarto 2', 'Banheiro', 'Sala', 'Cozinha', 'Alpendre / área de serviço', 'Jardim frontal', 'Quintal livre',
+    'Quarto 1', 'Quarto 2', 'Banheiro', 'Sala', 'Cozinha', 'Alpendre / área de serviço', 'Quintal livre',
   ]));
   const points = floor.walls.flatMap(wall => [wall.start, wall.end]);
   expect(Math.max(...points.map(point => point.x)) - Math.min(...points.map(point => point.x))).toBe(1400);
   expect(Math.max(...points.map(point => point.y)) - Math.min(...points.map(point => point.y))).toBe(3000);
-  expect(resolveRoomGeometry(floor)).toHaveLength(9);
+  expect(resolveRoomGeometry(floor)).toHaveLength(8);
 });
 
 test('portas e janelas cabem inteiras na parede de referência', () => {
@@ -39,4 +39,16 @@ test('portão frontal permite entrada e o telhado fica sobre a casa', () => {
   expect(wall.end.y).toBe(3000);
   expect(Math.min(wall.start.x, wall.end.x) + gate.position * Math.abs(wall.end.x - wall.start.x)).toBeLessThan(800);
   expect(floor.roof).toMatchObject({ shape: 'gable' });
+});
+
+test('fachada junto à rua e alpendre com meia parede e pilar', () => {
+  const facade = floor.walls.filter(w => ['w2', 'w3'].includes(w.id));
+  expect(facade).toHaveLength(2);
+  for (const wall of facade) expect([wall.start.y, wall.end.y]).toEqual([3000, 3000]);
+  const halfWall = floor.walls.find(w => w.id === 'meia-parede-alpendre')!;
+  expect(halfWall.start).toEqual({ x: 1100, y: 1700 });
+  expect(halfWall.end).toEqual({ x: 1400, y: 1700 });
+  expect(halfWall.height).toBeGreaterThan(0);
+  expect(halfWall.height).toBeLessThan(200);
+  expect(floor.columns.find(column => column.id === 'pilar-alpendre')?.position).toEqual(halfWall.start);
 });

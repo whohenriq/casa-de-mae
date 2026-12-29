@@ -1,7 +1,7 @@
 {
   "id": "casa-de-mae-base-14x30",
   "name": "Casa de mãe — terreno 14 × 30 m",
-  "description": "Rua na parte inferior da planta: olhando da rua, casa de 6 m à direita e 8 m livres à esquerda. Quartos seguidos por banheiro; alpendre e telhados provisórios.",
+  "description": "Fachada junto à calçada; casa de 6 m à direita de quem olha da rua e 8 m livres à esquerda. Alpendre nos fundos com pilar central e meia parede à esquerda de quem olha do quintal. Comprimentos provisórios.",
   "floors": [
     {
       "id": "terreo-base",
@@ -15,22 +15,8 @@
             "y": 3000
           },
           "end": {
-            "x": 1400,
+            "x": 800,
             "y": 3000
-          },
-          "thickness": 15,
-          "height": 200,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "w1",
-          "start": {
-            "x": 1400,
-            "y": 3000
-          },
-          "end": {
-            "x": 1400,
-            "y": 2550
           },
           "thickness": 15,
           "height": 200,
@@ -40,11 +26,11 @@
           "id": "w2",
           "start": {
             "x": 1400,
-            "y": 2550
+            "y": 3000
           },
           "end": {
             "x": 1100,
-            "y": 2550
+            "y": 3000
           },
           "thickness": 15,
           "height": 280,
@@ -54,35 +40,91 @@
           "id": "w3",
           "start": {
             "x": 1100,
-            "y": 2550
+            "y": 3000
           },
           "end": {
             "x": 800,
-            "y": 2550
+            "y": 3000
           },
           "thickness": 15,
           "height": 280,
           "color": "#eee9e1"
         },
         {
-          "id": "w4",
+          "id": "w6",
           "start": {
             "x": 800,
-            "y": 2550
+            "y": 3000
+          },
+          "end": {
+            "x": 800,
+            "y": 2650
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w7",
+          "start": {
+            "x": 800,
+            "y": 2650
+          },
+          "end": {
+            "x": 800,
+            "y": 2450
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w8",
+          "start": {
+            "x": 800,
+            "y": 2450
+          },
+          "end": {
+            "x": 800,
+            "y": 2000
+          },
+          "thickness": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w9",
+          "start": {
+            "x": 800,
+            "y": 2000
+          },
+          "end": {
+            "x": 800,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 200,
+          "color": "#eee9e1"
+        },
+        {
+          "id": "w10",
+          "start": {
+            "x": 800,
+            "y": 1700
           },
           "end": {
             "x": 0,
-            "y": 2550
+            "y": 1700
           },
           "thickness": 1,
           "height": 0,
           "color": "#eee9e1"
         },
         {
-          "id": "w5",
+          "id": "w11",
           "start": {
             "x": 0,
-            "y": 2550
+            "y": 1700
           },
           "end": {
             "x": 0,
@@ -93,98 +135,14 @@
           "color": "#eee9e1"
         },
         {
-          "id": "w6",
-          "start": {
-            "x": 800,
-            "y": 2550
-          },
-          "end": {
-            "x": 800,
-            "y": 2200
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "w7",
-          "start": {
-            "x": 800,
-            "y": 2200
-          },
-          "end": {
-            "x": 800,
-            "y": 2000
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "w8",
-          "start": {
-            "x": 800,
-            "y": 2000
-          },
-          "end": {
-            "x": 800,
-            "y": 1550
-          },
-          "thickness": 15,
-          "height": 280,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "w9",
-          "start": {
-            "x": 800,
-            "y": 1550
-          },
-          "end": {
-            "x": 800,
-            "y": 1250
-          },
-          "thickness": 15,
-          "height": 200,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "w10",
-          "start": {
-            "x": 800,
-            "y": 1250
-          },
-          "end": {
-            "x": 0,
-            "y": 1250
-          },
-          "thickness": 1,
-          "height": 0,
-          "color": "#eee9e1"
-        },
-        {
-          "id": "w11",
-          "start": {
-            "x": 0,
-            "y": 1250
-          },
-          "end": {
-            "x": 0,
-            "y": 2550
-          },
-          "thickness": 15,
-          "height": 200,
-          "color": "#eee9e1"
-        },
-        {
           "id": "w12",
           "start": {
             "x": 800,
-            "y": 1250
+            "y": 1700
           },
           "end": {
-            "x": 1400,
-            "y": 1250
+            "x": 1100,
+            "y": 1700
           },
           "thickness": 1,
           "height": 0,
@@ -194,7 +152,7 @@
           "id": "w13",
           "start": {
             "x": 1400,
-            "y": 1250
+            "y": 1700
           },
           "end": {
             "x": 1400,
@@ -226,7 +184,7 @@
           },
           "end": {
             "x": 0,
-            "y": 1250
+            "y": 1700
           },
           "thickness": 15,
           "height": 200,
@@ -236,11 +194,11 @@
           "id": "w16",
           "start": {
             "x": 1100,
-            "y": 2550
+            "y": 3000
           },
           "end": {
             "x": 1100,
-            "y": 2200
+            "y": 2650
           },
           "thickness": 15,
           "height": 280,
@@ -250,11 +208,11 @@
           "id": "w17",
           "start": {
             "x": 1100,
-            "y": 2200
+            "y": 2650
           },
           "end": {
             "x": 800,
-            "y": 2200
+            "y": 2650
           },
           "thickness": 15,
           "height": 280,
@@ -264,11 +222,11 @@
           "id": "w18",
           "start": {
             "x": 1100,
-            "y": 2200
+            "y": 2650
           },
           "end": {
             "x": 1100,
-            "y": 2050
+            "y": 2500
           },
           "thickness": 15,
           "height": 280,
@@ -278,11 +236,11 @@
           "id": "w19",
           "start": {
             "x": 1100,
-            "y": 2050
+            "y": 2500
           },
           "end": {
             "x": 1100,
-            "y": 2000
+            "y": 2450
           },
           "thickness": 15,
           "height": 280,
@@ -292,11 +250,11 @@
           "id": "w20",
           "start": {
             "x": 1100,
-            "y": 2000
+            "y": 2450
           },
           "end": {
             "x": 800,
-            "y": 2000
+            "y": 2450
           },
           "thickness": 15,
           "height": 280,
@@ -306,11 +264,11 @@
           "id": "w21",
           "start": {
             "x": 1100,
-            "y": 2000
+            "y": 2450
           },
           "end": {
             "x": 1100,
-            "y": 1550
+            "y": 2000
           },
           "thickness": 15,
           "height": 280,
@@ -320,11 +278,11 @@
           "id": "w22",
           "start": {
             "x": 1100,
-            "y": 1550
+            "y": 2000
           },
           "end": {
             "x": 800,
-            "y": 1550
+            "y": 2000
           },
           "thickness": 15,
           "height": 280,
@@ -334,11 +292,11 @@
           "id": "w23",
           "start": {
             "x": 1400,
-            "y": 2550
+            "y": 3000
           },
           "end": {
             "x": 1400,
-            "y": 2050
+            "y": 2500
           },
           "thickness": 15,
           "height": 280,
@@ -348,11 +306,11 @@
           "id": "w24",
           "start": {
             "x": 1400,
-            "y": 2050
+            "y": 2500
           },
           "end": {
             "x": 1100,
-            "y": 2050
+            "y": 2500
           },
           "thickness": 15,
           "height": 280,
@@ -362,11 +320,11 @@
           "id": "w25",
           "start": {
             "x": 1400,
-            "y": 2050
+            "y": 2500
           },
           "end": {
             "x": 1400,
-            "y": 1550
+            "y": 2000
           },
           "thickness": 15,
           "height": 280,
@@ -376,11 +334,11 @@
           "id": "w26",
           "start": {
             "x": 1400,
-            "y": 1550
+            "y": 2000
           },
           "end": {
             "x": 1100,
-            "y": 1550
+            "y": 2000
           },
           "thickness": 15,
           "height": 280,
@@ -390,39 +348,37 @@
           "id": "w27",
           "start": {
             "x": 1400,
-            "y": 1550
+            "y": 2000
           },
           "end": {
             "x": 1400,
-            "y": 1250
+            "y": 1700
           },
           "thickness": 15,
           "height": 200,
           "color": "#eee9e1"
+        },
+        {
+          "id": "meia-parede-alpendre",
+          "start": {
+            "x": 1100,
+            "y": 1700
+          },
+          "end": {
+            "x": 1400,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 110,
+          "color": "#a8563d",
+          "texture": "red-brick"
         }
       ],
       "rooms": [
         {
-          "id": "r0",
-          "name": "Jardim frontal",
-          "walls": [
-            "w0",
-            "w1",
-            "w2",
-            "w3",
-            "w4",
-            "w5"
-          ],
-          "floorTexture": "none",
-          "area": 63.0,
-          "color": "#bfd4b0",
-          "roomType": "outdoor"
-        },
-        {
           "id": "r1",
           "name": "Área livre à esquerda",
           "walls": [
-            "w4",
             "w6",
             "w7",
             "w8",
@@ -443,7 +399,8 @@
             "w12",
             "w13",
             "w14",
-            "w15"
+            "w15",
+            "meia-parede-alpendre"
           ],
           "floorTexture": "none",
           "area": 175.0,
@@ -531,7 +488,8 @@
             "w26",
             "w27",
             "w12",
-            "w9"
+            "w9",
+            "meia-parede-alpendre"
           ],
           "floorTexture": "ceramic-white",
           "area": 18.0,
@@ -615,7 +573,7 @@
         {
           "id": "portao-madeira",
           "wallId": "w0",
-          "position": 0.21428571428571427,
+          "position": 0.375,
           "width": 120,
           "height": 190,
           "type": "single",
@@ -647,7 +605,20 @@
       ],
       "furniture": [],
       "stairs": [],
-      "columns": [],
+      "columns": [
+        {
+          "id": "pilar-alpendre",
+          "position": {
+            "x": 1100,
+            "y": 1700
+          },
+          "rotation": 0,
+          "shape": "square",
+          "diameter": 15,
+          "height": 280,
+          "color": "#eee9e1"
+        }
+      ],
       "guides": [],
       "measurements": [],
       "annotations": [],
@@ -677,7 +648,8 @@
           "w24",
           "w25",
           "w26",
-          "w27"
+          "w27",
+          "meia-parede-alpendre"
         ]
       }
     }
