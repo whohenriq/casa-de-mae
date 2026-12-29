@@ -31,3 +31,12 @@ test('modelo não contém móveis e a prévia publicada corresponde à versionad
   expect(floor.furniture).toHaveLength(0);
   expect(readFileSync('static/base-dois-quartos.svg', 'utf8')).toBe(readFileSync('../exportacoes/base-dois-quartos.svg', 'utf8'));
 });
+
+test('portão frontal permite entrada e o telhado fica sobre a casa', () => {
+  const gate = floor.doors.find(door => door.id === 'portao-madeira')!;
+  const wall = floor.walls.find(item => item.id === gate.wallId)!;
+  expect(wall.start.y).toBe(3000);
+  expect(wall.end.y).toBe(3000);
+  expect(Math.min(wall.start.x, wall.end.x) + gate.position * Math.abs(wall.end.x - wall.start.x)).toBeLessThan(800);
+  expect(floor.roof).toMatchObject({ shape: 'gable' });
+});

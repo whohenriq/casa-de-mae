@@ -341,7 +341,7 @@
             "y": 2050
           },
           "thickness": 15,
-          "height": 200,
+          "height": 280,
           "color": "#eee9e1"
         },
         {
@@ -369,7 +369,7 @@
             "y": 1550
           },
           "thickness": 15,
-          "height": 200,
+          "height": 280,
           "color": "#eee9e1"
         },
         {
@@ -614,10 +614,10 @@
         },
         {
           "id": "portao-madeira",
-          "wallId": "w9",
-          "position": 0.5,
-          "width": 110,
-          "height": 210,
+          "wallId": "w0",
+          "position": 0.21428571428571427,
+          "width": 120,
+          "height": 190,
           "type": "single",
           "swingDirection": "left",
           "flipSide": false,

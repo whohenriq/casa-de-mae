@@ -1022,6 +1022,7 @@
       floorPlane.constant = 0;
       sceneGround.position.y = -1;
       buildWalls(currentFloor);
+      buildPlotScene(wallGroup, project, [{ floor: currentFloor, yOffset: 0 }], currentFloor.id, otherFloorsStyle);
       const ownFloors = stairFloors(project, currentFloor.id);
       buildStairwell(stairwellView(ownFloors, currentFloor.id));
       buildArrivingStairs(ownFloors, currentFloor.id, wallGroup);
@@ -1328,6 +1329,9 @@
     <button class="rounded bg-black/70 px-3 py-2 text-sm text-white hover:bg-black/80" onclick={exportBlenderScene}
       title={$t('viewerExport.help')}>{$t('viewerExport.button')}</button>
   </div>
+  {#if !showAllFloors && currentFloor}
+    <div class="absolute bottom-4 right-4 z-10"><RoofToggle onchange={() => rebuildScene(true)} /></div>
+  {/if}
   {#if showAllFloors && currentFloor}
     <div class="absolute bottom-4 right-4 z-10 flex flex-col items-end gap-1.5 pointer-events-none">
       <RoofToggle onchange={() => rebuildScene(true)} />
