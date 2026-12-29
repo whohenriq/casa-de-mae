@@ -29,7 +29,11 @@ const BOUNDARY_DASH = 60, BOUNDARY_GAP = 30;
  * null) carries no pick tag: a click passes through it to what stands below, as through a ceiling.
  */
 export function buildRoof(floor: Floor, yOffset: number, reference: StackedFloorsStyle | null): THREE.Mesh | null {
-  const roof = floorRoof(floor, WALL_THICKNESS);
+  // The Casa de mãe plan records which walls belong to the house and veranda;
+  // perimeter walls should not enlarge the roof to cover the entire plot.
+  const ids = (floor.roof as { casaWallIds?: unknown } | undefined)?.casaWallIds;
+  const roofFloor = Array.isArray(ids) && ids.length ? { ...floor, walls: floor.walls.filter(w => ids.includes(w.id)) } : floor;
+  const roof = floorRoof(roofFloor, WALL_THICKNESS);
   if (!roof) return null;
   const geometry = new THREE.BufferGeometry();
   geometry.setAttribute('position', new THREE.Float32BufferAttribute(roofTriangles(roof.solid), 3));

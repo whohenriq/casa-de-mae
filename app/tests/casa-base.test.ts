@@ -3,7 +3,6 @@ import { resolve } from 'node:path';
 import { expect, test } from 'vitest';
 import { readProject } from '$lib/utils/projectValidation';
 import { resolveRoomGeometry } from '$lib/utils/roomDetection';
-import { furnitureCatalog } from '$lib/utils/furnitureCatalog';
 
 const project = readProject(JSON.parse(readFileSync(resolve('../plantas/propostas/base-dois-quartos.json'), 'utf8')));
 const floor = project.floors[0];
@@ -28,8 +27,7 @@ test('portas e janelas cabem inteiras na parede de referência', () => {
   }
 });
 
-test('móveis têm modelos conhecidos e a prévia publicada corresponde à versionada', () => {
-  const ids = new Set(furnitureCatalog.map(item => item.id));
-  for (const item of floor.furniture) expect(ids.has(item.catalogId), item.catalogId).toBe(true);
+test('modelo não contém móveis e a prévia publicada corresponde à versionada', () => {
+  expect(floor.furniture).toHaveLength(0);
   expect(readFileSync('static/base-dois-quartos.svg', 'utf8')).toBe(readFileSync('../exportacoes/base-dois-quartos.svg', 'utf8'));
 });
