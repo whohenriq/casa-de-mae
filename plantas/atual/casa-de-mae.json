@@ -1,0 +1,22 @@
+{
+  "id": "casa-de-mae-atual",
+  "name": "Casa de mãe — levantamento pendente",
+  "description": "Planta vazia. Inserir medidas reais antes de propor a reforma.",
+  "floors": [
+    {
+      "id": "terreo",
+      "name": "Térreo",
+      "level": 0,
+      "walls": [],
+      "rooms": [],
+      "doors": [],
+      "windows": [],
+      "furniture": [],
+      "stairs": [],
+      "columns": []
+    }
+  ],
+  "activeFloorId": "terreo",
+  "createdAt": "2026-12-29T00:00:00.000Z",
+  "updatedAt": "2026-12-29T00:00:00.000Z"
+}

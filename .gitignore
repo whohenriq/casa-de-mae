@@ -1,0 +1,12 @@
+app/node_modules/
+app/.svelte-kit/
+app/build/
+app/test-results/
+app/playwright-report/
+app/benchmark-results/
+.env
+.env.*
+!.env.example
+.DS_Store
+referencias/*
+!referencias/README.md
