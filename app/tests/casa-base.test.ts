@@ -52,3 +52,11 @@ test('fachada junto à rua e alpendre com meia parede e pilar', () => {
   expect(halfWall.height).toBeLessThan(200);
   expect(floor.columns.find(column => column.id === 'pilar-alpendre')?.position).toEqual(halfWall.start);
 });
+
+ test('planta detecta dois quartos seguidos de banheiro da rua aos fundos', () => {
+  const faces = resolveRoomGeometry(floor);
+  const row = faces.filter(face => ['Quarto 1', 'Quarto 2', 'Banheiro'].includes(face.room.name))
+    .map(face => ({ name: face.room.name, y: face.polygon.reduce((sum, point) => sum + point.y, 0) / face.polygon.length }))
+    .sort((a, b) => b.y - a.y);
+  expect(row.map(face => face.name)).toEqual(['Quarto 1', 'Quarto 2', 'Banheiro']);
+});

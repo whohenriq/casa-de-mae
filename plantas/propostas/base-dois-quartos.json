@@ -72,7 +72,7 @@
           },
           "end": {
             "x": 800,
-            "y": 2450
+            "y": 2300
           },
           "thickness": 15,
           "height": 280,
@@ -82,7 +82,7 @@
           "id": "w8",
           "start": {
             "x": 800,
-            "y": 2450
+            "y": 2300
           },
           "end": {
             "x": 800,
@@ -240,7 +240,7 @@
           },
           "end": {
             "x": 1100,
-            "y": 2450
+            "y": 2300
           },
           "thickness": 15,
           "height": 280,
@@ -250,11 +250,11 @@
           "id": "w20",
           "start": {
             "x": 1100,
-            "y": 2450
+            "y": 2300
           },
           "end": {
             "x": 800,
-            "y": 2450
+            "y": 2300
           },
           "thickness": 15,
           "height": 280,
@@ -264,7 +264,7 @@
           "id": "w21",
           "start": {
             "x": 1100,
-            "y": 2450
+            "y": 2300
           },
           "end": {
             "x": 1100,
@@ -384,7 +384,8 @@
             "w8",
             "w9",
             "w10",
-            "w11"
+            "w11",
+            "w0"
           ],
           "floorTexture": "none",
           "area": 104.0,
@@ -432,7 +433,7 @@
             "w7"
           ],
           "floorTexture": "ceramic-white",
-          "area": 6.0,
+          "area": 10.5,
           "color": "#efe6d5",
           "roomType": "indoor"
         },
@@ -446,7 +447,7 @@
             "w8"
           ],
           "floorTexture": "ceramic-white",
-          "area": 13.5,
+          "area": 9,
           "color": "#efe6d5",
           "roomType": "indoor"
         },
@@ -523,7 +524,7 @@
           "leafStyle": "slab"
         },
         {
-          "id": "banheiro",
+          "id": "porta-quarto2",
           "wallId": "w18",
           "position": 0.4666666666666667,
           "width": 80,
@@ -535,9 +536,9 @@
           "leafStyle": "slab"
         },
         {
-          "id": "quarto2",
+          "id": "porta-banheiro",
           "wallId": "w21",
-          "position": 0.7111111111111111,
+          "position": 0.5,
           "width": 80,
           "height": 210,
           "type": "single",
