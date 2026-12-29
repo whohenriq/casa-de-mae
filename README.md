@@ -12,12 +12,20 @@ Terreno informado: **8 × 30 m**. O modelo inicial inclui dois quartos, banheiro
 
 ## Começar
 
-1. Abra o editor e importe `plantas/atual/casa-de-mae.json` em File → Import JSON.
-2. A planta inicial está vazia: aguarda o levantamento das medidas reais.
-3. Desenhe a casa atual, confira as medidas e exporte o JSON nativo.
-4. Atualize o arquivo versionado e faça commit. Para outra proposta, use `plantas/propostas/`.
+1. Abra o [modelo inicial](https://whohenriq.github.io/casa-de-mae/casa/) e clique em **Abrir modelo em 2D e 3D**.
+2. Explore a proposta e ajuste a planta no editor. Use **Salvar** para guardar as edições neste navegador.
+3. Exporte o JSON nativo pelo menu **Arquivo** e registre a versão em `plantas/propostas/`, seguindo a seção abaixo.
+4. Faça commit e push para manter a proposta no histórico do GitHub.
 
 O editor salva no navegador. Exportar e fazer commit é necessário para manter o histórico no GitHub; não existe sincronização automática ou edição simultânea nesta versão.
+
+### Levantar a casa existente
+
+A proposta inicial não representa o levantamento da casa atual. Para registrar como ela é hoje:
+
+1. Abra o editor e importe `plantas/atual/casa-de-mae.json` em **Arquivo → Importar JSON**.
+2. Essa planta está vazia: desenhe os ambientes conforme as medidas reais e confira o resultado.
+3. Exporte o JSON nativo, atualize o arquivo em `plantas/atual/` e faça commit e push.
 
 ## Versionar uma planta
 
